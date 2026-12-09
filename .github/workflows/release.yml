@@ -1,0 +1,77 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+
+      - name: Verify tag and version
+        shell: bash
+        run: |
+          set -euo pipefail
+          version="$(tr -d '\r\n' < VERSION)"
+          test "v${version}" = "${GITHUB_REF_NAME}"
+          grep -q "## \[${version}\]" CHANGELOG.md
+
+      - name: Run tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/validate_skill.py --tag "${GITHUB_REF_NAME}"
+          python3 -m unittest discover -s tests -v
+
+      - name: Build release package
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/package_release.py \
+            --output-dir dist \
+            --tag "${GITHUB_REF_NAME}"
+
+      - name: Verify ZIP installation
+        shell: bash
+        run: |
+          set -euo pipefail
+          temp_dir="$(mktemp -d)"
+          python3 -m zipfile -e "dist/yuanjie-writing-coach-v${GITHUB_REF_NAME#v}.zip" "$temp_dir"
+          test -f "$temp_dir/yuanjie-writing-coach/SKILL.md"
+          test ! -e "$temp_dir/yuanjie-writing-coach/.github"
+          test ! -e "$temp_dir/yuanjie-writing-coach/tests"
+          python3 "$temp_dir/yuanjie-writing-coach/scripts/validate_skill.py" \
+            --tag "${GITHUB_REF_NAME}"
+
+      - name: Verify Git installation
+        shell: bash
+        run: |
+          set -euo pipefail
+          temp_dir="$(mktemp -d)"
+          git clone --branch "${GITHUB_REF_NAME}" --depth 1 \
+            "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}.git" \
+            "$temp_dir/yuanjie-writing-coach"
+          python3 "$temp_dir/yuanjie-writing-coach/scripts/validate_skill.py" \
+            --tag "${GITHUB_REF_NAME}"
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create "${GITHUB_REF_NAME}" \
+            dist/yuanjie-writing-coach-v*.zip \
+            dist/yuanjie-writing-coach-v*.zip.sha256 \
+            --title "${GITHUB_REF_NAME}" \
+            --generate-notes \
+            --verify-tag

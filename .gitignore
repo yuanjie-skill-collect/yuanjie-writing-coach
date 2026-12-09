@@ -1,0 +1,30 @@
+# Private source archive and working files
+source-docs/
+private/
+work/
+tmp/
+releases/
+
+# Local test and cache output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*
+
+# Release build output outside dist/
+*.zip
+*.sha256

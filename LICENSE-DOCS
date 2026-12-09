@@ -1,0 +1,21 @@
+Documentation License
+=====================
+
+Unless a file states otherwise, the non-code documentation in this repository -
+including README.md, RIGHTS.md, THIRD-PARTY-NOTICES.md, CHANGELOG.md, and the
+Markdown files under references/, docs/, and assets/ - is licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License (CC BY-NC-SA 4.0).
+
+License summary:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Legal code:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Attribution should identify "yuanjie-writing-coach" and the maintainers named in
+RIGHTS.md. Commercial redistribution of the licensed documentation is not
+permitted without separate permission from the relevant rights holder.
+
+Executable code and scripts are licensed separately under the MIT License in
+LICENSE. Third-party materials are identified in THIRD-PARTY-NOTICES.md.
