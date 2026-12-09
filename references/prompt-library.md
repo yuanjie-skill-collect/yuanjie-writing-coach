@@ -6,9 +6,9 @@
 
 | 分类 | ID |
 | --- | --- |
-| Find a starting point | `start-entry-01`, `start-no-connection-01` |
-| Deepen a draft | `deepen-ai-followup-01`, `deepen-evidence-01`, `deepen-exception-01` |
-| Review records | `review-clues-01`, `review-ninegrid-question-01`, `review-evidence-audit-01` |
+| 寻找写作入口 | `start-entry-01`, `start-no-connection-01` |
+| 深化原稿 | `deepen-ai-followup-01`, `deepen-evidence-01`, `deepen-exception-01` |
+| 复盘记录 | `review-clues-01`, `review-ninegrid-question-01`, `review-evidence-audit-01` |
 
 ## 寻找写作入口
 
