@@ -1,44 +1,37 @@
-# Privacy and Safety
+# 隐私与安全
 
-## Local Files
+## 本地文件
 
-The skill does not intentionally read, create, or save the user's local writing
-files. It operates on material supplied in the current conversation.
+本 Skill 不会主动读取、创建或保存用户的本地写作文件，只处理当前对话中提供的材料。
 
-## Model Service
+## 模型服务
 
-“Not saved by the skill” does not mean the conversation stays on the local
-computer. The active model provider may process conversation content according
-to its own data policy, retention settings, and account controls.
+“Skill 不保存文件”不等于对话内容只留在本机。当前使用的模型服务仍可能按照其数据政策、保留设置和账号控制处理对话内容。
 
-## Public Issues
+## 公开 Issue
 
-GitHub Issues are public. Do not post:
+GitHub Issue 是公开的。不要发布：
 
-- real names or contact details;
-- private drafts or participant stories;
-- Feishu document links;
-- meeting links, passwords, or questionnaire addresses;
-- screenshots containing faces, accounts, or private messages;
-- credentials, tokens, cookies, or environment values.
+- 真实姓名或联系方式；
+- 私人原稿或学员故事；
+- 飞书文档链接；
+- 会议链接、密码或问卷地址；
+- 含人脸、账号或私人消息的截图；
+- 凭据、Token、Cookie 或环境变量值。
 
-Use a synthetic example and remove details that could identify a person.
+请使用虚构示例，并移除可能识别个人身份的信息。
 
-## Suggested Redaction
+## 建议的脱敏方式
 
-Replace:
+可以将：
 
-- names with roles such as “朋友 A”;
-- employers and schools with “单位” or “学校”;
-- precise locations with general descriptions;
-- direct quotes that could identify someone with a paraphrase.
+- 姓名替换为“朋友 A”等角色；
+- 单位和学校替换为“单位”“学校”；
+- 精确地点替换为大致描述；
+- 可能识别个人的原话改成转述。
 
-## Crisis Boundary
+## 紧急安全边界
 
-This skill is not a mental-health service. If writing reveals self-harm,
-immediate danger, abuse, or another emergency, stop the writing exercise and
-encourage the user to contact local emergency services or a trusted person.
+本 Skill 不是心理治疗服务。如果书写内容披露自伤、现实危险、虐待或其他紧急情况，应停止写作练习，鼓励用户联系当地紧急服务或可信任的人。
 
-Do not diagnose, promise confidentiality beyond the platform's actual policy, or
-continue the normal coaching workflow as if the disclosure were only a writing
-topic.
+不要诊断，不要承诺平台实际政策之外的保密，也不要把紧急披露当成普通写作主题继续追问。

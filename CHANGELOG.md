@@ -1,14 +1,23 @@
-# Changelog
+# 更新记录
 
-All notable changes to this project are documented here. The project follows Semantic Versioning.
+本项目的重要变更记录在这里，版本遵循语义化版本规则。
+
+## [0.1.1] - 2026-12-09
+
+### 变更
+
+- 将 Skill 指令、方法说明、提示词索引、来源索引和维护文档统一为中文。
+- 将 GitHub Issue 模板和用户可见的脚本提示改为中文。
+- 保留专业术语、命令、文件路径、稳定 ID 和正式许可证英文文本。
+- 不改变三种写作模式、提示词内容和 AI 行为。
 
 ## [0.1.0] - 2026-12-09
 
-### Added
+### 新增
 
-- Initial three-mode writing coach: start writing, deepen a draft, and review multiple entries.
-- Shared evidence and AI-questioning rules derived from the training-camp materials.
-- Prompt library with stable IDs, adapted prompts, and public source labels.
-- Nine-grid, four-layer writing, fact/inference, and repeat/change/counterexample methods.
-- Git and ZIP installation guidance, release packaging, and read-only upgrade checks.
-- De-identified public documentation, authorization summary, and WeChat follow guidance.
+- 初始版本：开始写、深化原稿和周复盘三种写作教练模式。
+- 基于训练营资料整理的证据标签和 AI 提问规则。
+- 带稳定 ID、适配版和公开来源标签的提示词库。
+- 四层书写、事实与推断、重复/变化/反例和九宫格方法。
+- Git、ZIP 安装说明，Release 打包和只读升级检查。
+- 脱敏公开文档、授权摘要和公众号关注说明。

@@ -1,24 +1,22 @@
-# Prompt Library
+# 提示词库
 
-This library separates source prompts, adapted coaching prompts, and new prompts.
-Keep the type label when copying or displaying an entry.
+这里区分原文提示词、训练营教练适配版和本项目新增提示词。展示或复制条目时，保留类型标签和稳定 ID。
 
-## Index
+## 索引
 
-| Category | IDs |
+| 分类 | ID |
 | --- | --- |
 | Find a starting point | `start-entry-01`, `start-no-connection-01` |
 | Deepen a draft | `deepen-ai-followup-01`, `deepen-evidence-01`, `deepen-exception-01` |
 | Review records | `review-clues-01`, `review-ninegrid-question-01`, `review-evidence-audit-01` |
 
-## Find a Starting Point
+## 寻找写作入口
 
 ### start-entry-01
 
-- Type: `adapted`
-- Purpose: Turn a broad theme into one concrete writing entry.
-- Source: Adapted from the camp's concrete-observation and one-question coaching
-  methods; this wording is project-created.
+- 类型（Type）：`adapted`
+- 用途：把宽泛主题缩小成一个具体的写作入口。
+- 来源：根据训练营的具体观察和“一次只问一个问题”方法改编，本条措辞由本项目整理。
 
 ```text
 我想写的主题是：____。
@@ -30,9 +28,9 @@ Keep the type label when copying or displaying an entry.
 
 ### start-no-connection-01
 
-- Type: `source`
-- Purpose: Find a small entry when the user feels no connection to a prompt.
-- Source: `SRC-W2-WECHAT`
+- 类型（Type）：`source`
+- 用途：用户觉得题目没有连接时，帮助找到一个小而具体的入口。
+- 来源：`SRC-W2-WECHAT`
 
 ```text
 今天的主题和问题是：____。
@@ -45,13 +43,13 @@ Keep the type label when copying or displaying an entry.
 找到入口后，停止代答，让我自己写。
 ```
 
-## Deepen a Draft
+## 深化原稿
 
 ### deepen-ai-followup-01
 
-- Type: `source`
-- Purpose: Let AI extend thinking without rewriting the draft.
-- Source: `SRC-LIVE-01`
+- 类型（Type）：`source`
+- 用途：让 AI 延长思考，但不改写原稿。
+- 来源：`SRC-LIVE-01`
 
 ```text
 下面是我今天写的几句话。
@@ -63,9 +61,9 @@ Keep the type label when copying or displaying an entry.
 
 ### deepen-evidence-01
 
-- Type: `adapted`
-- Purpose: Separate lived facts, interpretations, feelings, and later understanding.
-- Source: Adapted from `SRC-LIVE-02` and `SRC-W3-FEISHU`.
+- 类型（Type）：`adapted`
+- 用途：区分亲历事实、推断、感受和后来理解。
+- 来源：根据 `SRC-LIVE-02` 和 `SRC-W3-FEISHU` 改编。
 
 ```text
 下面是我的原稿。
@@ -83,10 +81,9 @@ Keep the type label when copying or displaying an entry.
 
 ### deepen-exception-01
 
-- Type: `new`
-- Purpose: Test a broad self-judgment against an exception.
-- Source: New wording based on the repeat/change/counterexample method in
-  `SRC-W2-WECHAT` and `SRC-W3-FEISHU`.
+- 类型（Type）：`new`
+- 用途：用一个例外检验宽泛的自我判断。
+- 来源：本项目根据 `SRC-W2-WECHAT` 和 `SRC-W3-FEISHU` 中的重复、变化、反例方法新增。
 
 ```text
 我原稿里有一句对自己的概括：____。
@@ -97,13 +94,13 @@ Keep the type label when copying or displaying an entry.
 如果不能从我的材料中找到依据，请明确指出“目前信息不足”，不要替我补理由。
 ```
 
-## Review Records
+## 复盘记录
 
 ### review-clues-01
 
-- Type: `adapted`
-- Purpose: Compare two or more entries for repetition, change, contradiction, or a counterexample.
-- Source: Adapted from the fragment-comparison method in `SRC-LIVE-02`.
+- 类型（Type）：`adapted`
+- 用途：比较多篇记录中的重复、变化、矛盾或反例。
+- 来源：根据 `SRC-LIVE-02` 的片段比较方法改编。
 
 ```text
 下面是我提供的几条记录。
@@ -122,9 +119,9 @@ Keep the type label when copying or displaying an entry.
 
 ### review-ninegrid-question-01
 
-- Type: `source`
-- Purpose: Use one nine-grid lens without asking AI to fill the grid for the user.
-- Source: `SRC-W2-WECHAT`
+- 类型（Type）：`source`
+- 用途：使用一个九宫格角度继续追问，但不让 AI 替用户填格。
+- 来源：`SRC-W2-WECHAT`
 
 ```text
 下面是我的真实书写，以及我的九宫格名称。
@@ -137,10 +134,9 @@ Keep the type label when copying or displaying an entry.
 
 ### review-evidence-audit-01
 
-- Type: `new`
-- Purpose: Keep a weekly finding within the limits of the available material.
-- Source: New wording based on the evidence and comparative methods in
-  `SRC-W1-WECHAT`, `SRC-W3-FEISHU`, and `SRC-LIVE-02`.
+- 类型（Type）：`new`
+- 用途：让周复盘发现保持在现有材料能够支持的范围内。
+- 来源：本项目根据 `SRC-W1-WECHAT`、`SRC-W3-FEISHU` 和 `SRC-LIVE-02` 的证据与比较方法新增。
 
 ```text
 这是我本周准备保留的一条复盘发现：
@@ -159,12 +155,10 @@ ____。
 最后只问我一个下周可以继续观察的问题。
 ```
 
-## Public Display Rules
+## 公开展示规则
 
-- `source` prompts may be displayed because they are included in this public
-  package and their source status is recorded.
-- `adapted` and `new` prompts must not be described as Yuanjie's original wording.
-- If a requested original prompt is not in this file, say it is not included in
-  the public package and offer the nearest adapted entry instead.
-- Do not add private links, names, participant examples, meeting passwords, or
-  questionnaire URLs when copying a prompt.
+- `source` 表示原文提示词；只有已经进入公开包并记录来源状态时才能展示。
+- `adapted` 表示训练营教练适配版，不得说成园姐原文。
+- `new` 表示本项目新增，不得归到原文作者名下。
+- 用户请求的原文不在本文件中时，要说明公开包未包含，并提供最接近的适配版。
+- 复制提示词时，不要加入私人链接、姓名、学员案例、会议密码或问卷地址。

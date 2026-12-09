@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a deterministic release ZIP using an explicit allowlist."""
+"""按显式允许清单构建可重复的 Release ZIP。"""
 
 from __future__ import annotations
 
@@ -29,7 +29,7 @@ def load_validator(root: Path):
     path = root / "scripts" / "validate_skill.py"
     spec = importlib.util.spec_from_file_location("validate_skill", path)
     if spec is None or spec.loader is None:
-        raise RuntimeError("Could not load validate_skill.py")
+        raise RuntimeError("无法加载 validate_skill.py")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -43,7 +43,7 @@ def collect_files(root: Path) -> list[Path]:
                 files.append(path)
     missing = [path for path in files if not path.is_file()]
     if missing:
-        raise FileNotFoundError(f"Missing release files: {missing}")
+        raise FileNotFoundError(f"缺少发布文件：{missing}")
     return sorted(files, key=lambda path: path.relative_to(root).as_posix())
 
 
@@ -53,7 +53,7 @@ def build(root: Path, output_dir: Path, tag: str | None = None) -> tuple[Path, P
     validator = load_validator(root)
     errors = validator.validate(root, expected_tag)
     if errors:
-        raise RuntimeError("Validation failed:\n" + "\n".join(f"- {item}" for item in errors))
+        raise RuntimeError("校验失败：\n" + "\n".join(f"- {item}" for item in errors))
 
     output_dir.mkdir(parents=True, exist_ok=True)
     archive_name = f"yuanjie-writing-coach-v{version}.zip"

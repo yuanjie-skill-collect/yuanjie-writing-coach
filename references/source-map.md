@@ -1,23 +1,21 @@
-# Public Source Map
+# 公开来源索引
 
-This is a coarse, de-identified map. It intentionally omits private links, names,
-meeting details, questionnaire addresses, and detailed internal location data.
+这是经过脱敏和粗粒度处理的来源索引。故意省略私人链接、姓名、会议信息、问卷地址和详细的内部位置信息。
 
-| Source ID | Public description | Used for |
+| 来源 ID | 公开说明 | 主要用途 |
 | --- | --- | --- |
-| `SRC-W1-WECHAT` | Week 1 writing Q&A published as a public article | Concrete expression, comparison, evidence, object awareness |
-| `SRC-W2-WECHAT` | Week 2 writing Q&A published as a public article | Reflection, nine-grid questions, AI questioning, record comparison |
-| `SRC-W3-FEISHU` | Week 3 full-group Q&A document | Deepening judgment, fact/inference, AI use, repeated themes, evidence limits |
-| `SRC-W4-FEISHU` | Week 4 peer-answer document | Write-first practice, body awareness, new angles, action, AI dialogue |
-| `SRC-W5-FEISHU` | Week 5 detail-observation Q&A document | Observation, concrete detail, change, questions, five-step practice |
-| `SRC-LIVE-01` | First live course handout | Expression channel, writing compounding, four layers, nine-grid, one-page system |
-| `SRC-LIVE-02` | Second live course handout | Honest record, memory limits, fact/inference, fragment comparison |
-| `SRC-INDEX` | De-identified course index | Scope confirmation and topic sequencing only |
+| `SRC-W1-WECHAT` | 第一周公众号答疑资料 | 具体表达、比较、证据、对象感 |
+| `SRC-W2-WECHAT` | 第二周公众号答疑资料 | 复盘、九宫格追问、AI 提问、记录比较 |
+| `SRC-W3-FEISHU` | 第三周飞书答疑资料 | 深化判断、事实与推断、AI 使用、重复主题、证据边界 |
+| `SRC-W4-FEISHU` | 第四周飞书答疑资料 | 先写再说、身体觉察、新角度、行动、AI 对话 |
+| `SRC-W5-FEISHU` | 第五周飞书答疑资料 | 观察、具体细节、变化、提问、五步练习 |
+| `SRC-LIVE-01` | 第一场直播课件 | 表达通道、写作复利、四层书写、九宫格、一张纸系统 |
+| `SRC-LIVE-02` | 第二场直播课件 | 诚实记录、记忆边界、事实与推断、片段比较 |
+| `SRC-INDEX` | 脱敏后的训练营索引 | 确认范围与主题顺序 |
 
-## Publication Rules
+## 公开规则
 
-- Keep this map coarse.
-- Do not add private document URLs or full titles containing personal information.
-- Keep detailed attribution and private verification records outside Git.
-- When a new source is added, create a stable source ID and update this map,
-  `prompt-library.md`, `THIRD-PARTY-NOTICES.md`, and the relevant tests.
+- 保持来源说明粗粒度。
+- 不加入私人文档 URL 或包含个人信息的完整标题。
+- 详细署名和私人核验记录保存在 Git 之外。
+- 新增来源时，建立稳定来源 ID，并更新本文件、`prompt-library.md`、`THIRD-PARTY-NOTICES.md` 和相关测试。

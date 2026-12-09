@@ -80,7 +80,7 @@ class UpgradeTests(unittest.TestCase):
     def test_dirty_worktree_stops(self) -> None:
         remote, _, install = self.make_two_tag_remote()
         (install / "VERSION").write_text("dirty\n", encoding="utf-8")
-        with self.assertRaisesRegex(UPGRADE.UpgradeError, "local changes"):
+        with self.assertRaisesRegex(UPGRADE.UpgradeError, "本地修改"):
             UPGRADE.require_safe_git_install(install, str(remote))
 
     def test_wrong_remote_stops(self) -> None:

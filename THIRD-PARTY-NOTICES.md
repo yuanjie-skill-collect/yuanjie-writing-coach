@@ -1,26 +1,17 @@
-# Third-Party Notices
+# 第三方说明
 
-This project is derived from de-identified ideas discussed in the authorized
-training-camp materials listed in the public source map. It does not reproduce
-the full source articles, Feishu documents, slide decks, videos, participant
-examples, or private links.
+本项目根据已获授权的训练营资料，整理脱敏后的方法。公开来源见 [references/source-map.md](references/source-map.md)。本仓库不复制完整的原始文章、飞书文档、课件、视频、学员案例或私人链接。
 
-## Referenced Ideas
+## 引用观点
 
-The methods summarized here include narrative and reflective-writing concepts
-that the original materials attribute to published authors and researchers.
-Those works remain the property of their respective rights holders. This project
-does not include their full texts.
+原始资料中提到了部分已出版作者和研究者的叙事、反思写作观点。相关作品的权利仍归各自权利人所有，本项目不包含其完整正文。
 
-## Source Prompts
+## 提示词来源
 
-Prompt entries marked `source` are short, de-identified prompt texts used with
-permission in this public skill. Adapted entries are marked `adapted`; new
-entries are marked `new`. The type label must not be removed.
+标记为 `source` 的条目是经过脱敏并获准公开使用的短提示词原文；`adapted` 表示训练营教练适配版；`new` 表示本项目新增。展示时不得删除类型标签，也不得把改编或新增内容说成原文。
 
-## Licenses
+## 许可证
 
-- Executable code and scripts: MIT, see LICENSE.
-- Original project documentation and adapted prompt text: CC BY-NC-SA 4.0,
-  see LICENSE-DOCS.
-- Third-party names and works remain subject to their own rights.
+- 可执行代码和脚本：MIT，见 `LICENSE`。
+- 本项目文档和适配后的提示词文字：CC BY-NC-SA 4.0，见 `LICENSE-DOCS`。
+- 第三方名称和作品仍受各自权利约束。

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check or apply a safe update to a Git-based installed skill."""
+"""检查或应用 Git 安装版 Skill 的安全更新。"""
 
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ def select_latest_release(releases: Iterable[dict]) -> dict:
         ):
             eligible.append((version, tag, release))
     if not eligible:
-        raise UpgradeError("No stable semantic-version GitHub Release is available")
+        raise UpgradeError("目前没有可用的稳定语义化版本 GitHub Release")
     eligible.sort(key=lambda item: item[0])
     return eligible[-1][2]
 
@@ -58,7 +58,7 @@ def _git(root: Path, *args: str, check: bool = True) -> str:
         check=False,
     )
     if check and process.returncode:
-        raise UpgradeError(process.stderr.strip() or f"git {' '.join(args)} failed")
+        raise UpgradeError(process.stderr.strip() or f"git {' '.join(args)} 执行失败")
     return process.stdout.strip()
 
 
@@ -70,14 +70,14 @@ def _remote_url(root: Path) -> str:
 def require_safe_git_install(root: Path, expected_remote: str = REPO_URL) -> None:
     if not (root / ".git").exists():
         raise UpgradeError(
-            "This is a ZIP installation. Download the latest Release ZIP and do not overwrite automatically."
+            "当前是 ZIP 安装。请下载最新 Release ZIP，不要自动覆盖现有目录。"
         )
     expected = expected_remote.removesuffix(".git")
     if _remote_url(root) != expected:
-        raise UpgradeError("origin does not point to the supported repository")
+        raise UpgradeError("origin 未指向受支持的仓库")
     dirty = _git(root, "status", "--porcelain")
     if dirty:
-        raise UpgradeError("The installation has local changes; update stopped")
+        raise UpgradeError("安装目录存在本地修改，已停止更新")
 
 
 def installed_version(root: Path) -> str:
@@ -96,7 +96,7 @@ def fetch_releases() -> list[dict]:
 def verify_remote_tag(root: Path, tag: str) -> None:
     output = _git(root, "ls-remote", "--tags", "origin", f"refs/tags/{tag}")
     if not output:
-        raise UpgradeError(f"Remote tag {tag} does not exist")
+        raise UpgradeError(f"远端标签 {tag} 不存在")
 
 
 def run_validator(root: Path, tag: str) -> None:
@@ -109,7 +109,7 @@ def run_validator(root: Path, tag: str) -> None:
         check=False,
     )
     if process.returncode:
-        raise UpgradeError(process.stdout.strip() or "Validation failed")
+        raise UpgradeError(process.stdout.strip() or "校验失败")
 
 
 def apply_update(
@@ -139,7 +139,7 @@ def check(root: Path) -> None:
     try:
         require_safe_git_install(root)
     except UpgradeError as error:
-        print(f"Installed version: v{current}")
+        print(f"已安装版本：v{current}")
         print(str(error))
         return
     release = select_latest_release(fetch_releases())
@@ -147,10 +147,10 @@ def check(root: Path) -> None:
     verify_remote_tag(root, tag)
     latest = semver(tag)
     current_version = tuple(int(part) for part in current.split("."))
-    status = "update available" if latest and latest > current_version else "up to date"
-    print(f"Installed version: v{current}")
-    print(f"Latest stable release: {tag}")
-    print(f"Status: {status}")
+    status = "有可用更新" if latest and latest > current_version else "已是最新版本"
+    print(f"已安装版本：v{current}")
+    print(f"最新稳定 Release：{tag}")
+    print(f"状态：{status}")
 
 
 def main() -> int:
@@ -168,10 +168,10 @@ def main() -> int:
         release = select_latest_release(fetch_releases())
         tag = str(release["tag_name"])
         apply_update(root, tag)
-        print(f"Updated to {tag}. Start a new Codex session to reload the skill.")
+        print(f"已更新到 {tag}。请新开一个 Codex 会话，让 Skill 重新加载。")
         return 0
     except (UpgradeError, OSError, urllib.error.URLError) as error:
-        print(f"Upgrade stopped: {error}", file=sys.stderr)
+        print(f"升级已停止：{error}", file=sys.stderr)
         return 1
 
 

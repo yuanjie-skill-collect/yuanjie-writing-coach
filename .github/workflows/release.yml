@@ -1,4 +1,4 @@
-name: Release
+name: 发布
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Existing tag to release, for example v0.1.0"
+        description: "要发布的现有标签，例如 v0.1.1"
         required: true
         type: string
 
@@ -18,13 +18,13 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: 检出代码
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           fetch-depth: 0
           ref: ${{ inputs.tag || github.ref }}
 
-      - name: Verify tag and version
+      - name: 校验标签与版本
         shell: bash
         env:
           RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
@@ -34,7 +34,7 @@ jobs:
           test "v${version}" = "${RELEASE_TAG}"
           grep -q "## \[${version}\]" CHANGELOG.md
 
-      - name: Run tests
+      - name: 运行测试
         shell: bash
         env:
           RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
@@ -43,7 +43,7 @@ jobs:
           python3 scripts/validate_skill.py --tag "${RELEASE_TAG}"
           python3 -m unittest discover -s tests -v
 
-      - name: Build release package
+      - name: 构建发布包
         shell: bash
         env:
           RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
@@ -53,7 +53,7 @@ jobs:
             --output-dir dist \
             --tag "${RELEASE_TAG}"
 
-      - name: Verify ZIP installation
+      - name: 校验 ZIP 安装
         shell: bash
         env:
           RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
@@ -67,7 +67,7 @@ jobs:
           python3 "$temp_dir/yuanjie-writing-coach/scripts/validate_skill.py" \
             --tag "${RELEASE_TAG}"
 
-      - name: Verify Git installation
+      - name: 校验 Git 安装
         shell: bash
         env:
           RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
@@ -80,7 +80,7 @@ jobs:
           python3 "$temp_dir/yuanjie-writing-coach/scripts/validate_skill.py" \
             --tag "${RELEASE_TAG}"
 
-      - name: Create GitHub Release
+      - name: 创建 GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ inputs.tag || github.ref_name }}

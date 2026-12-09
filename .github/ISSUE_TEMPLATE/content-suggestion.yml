@@ -1,45 +1,45 @@
-name: Content suggestion
-description: Suggest a de-identified writing method, prompt, or documentation improvement.
-title: "[Content] "
+name: 内容建议
+description: 提交已脱敏的写作方法、提示词或文档改进建议。
+title: "[内容] "
 labels:
   - content
 body:
   - type: markdown
     attributes:
       value: |
-        Do not submit copyrighted source text, private course files, participant stories, names, links, passwords, or credentials. Describe the method in your own words.
+        不要提交受版权保护的原文、私人课程文件、学员故事、姓名、链接、密码或凭据。请用自己的语言描述方法。
   - type: dropdown
     id: area
     attributes:
-      label: Area
+      label: 相关内容
       options:
-        - Start writing
-        - Deepen a draft
-        - Weekly review
-        - Prompt wording
-        - Documentation
-        - Other
+        - 开始写
+        - 深化原稿
+        - 周复盘
+        - 提示词措辞
+        - 文档
+        - 其他
     validations:
       required: true
   - type: textarea
     id: suggestion
     attributes:
-      label: Suggested improvement
-      description: Use a synthetic or fully de-identified example.
+      label: 改进建议
+      description: 使用虚构或完全脱敏的示例。
     validations:
       required: true
   - type: textarea
     id: reason
     attributes:
-      label: Why it improves the skill
+      label: 为什么这能改进 Skill
     validations:
       required: true
   - type: checkboxes
     id: rights
     attributes:
-      label: Content confirmation
+      label: 内容确认
       options:
-        - label: I did not include private, identifying, or unauthorized third-party content.
+        - label: 我没有包含私人、可识别身份或未经授权的第三方内容。
           required: true
-        - label: I understand that Pull Requests are not accepted for this repository.
+        - label: 我理解本仓库不接受 Pull Request。
           required: true

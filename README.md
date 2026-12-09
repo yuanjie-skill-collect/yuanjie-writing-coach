@@ -53,7 +53,7 @@
 
 ## 安装
 
-推荐通过最新稳定 Release 安装。下面的示例版本是 `v0.1.0`。
+推荐通过最新稳定 Release 安装。下面的示例版本是 `v0.1.1`。
 
 ### 让 Codex 自动安装
 
@@ -63,7 +63,7 @@
 请从 https://github.com/yuanjie-skill-collect/yuanjie-writing-coach
 安装最新稳定 Release 到 Codex Skills 目录，目录名为 yuanjie-writing-coach。
 优先使用 CODEX_HOME/skills，未设置 CODEX_HOME 时使用 ~/.codex/skills。
-安装后运行 scripts/validate_skill.py --tag v0.1.0，并报告版本。不要修改其他 Skill。
+安装后运行 scripts/validate_skill.py --tag v0.1.1，并报告版本。不要修改其他 Skill。
 ```
 
 ### Git 克隆
@@ -77,10 +77,10 @@ $skills = if ($env:CODEX_HOME) {
   Join-Path $HOME '.codex\skills'
 }
 New-Item -ItemType Directory -Force $skills | Out-Null
-git clone --branch v0.1.0 --depth 1 `
+git clone --branch v0.1.1 --depth 1 `
   https://github.com/yuanjie-skill-collect/yuanjie-writing-coach.git `
   (Join-Path $skills 'yuanjie-writing-coach')
-python (Join-Path $skills 'yuanjie-writing-coach\scripts\validate_skill.py') --tag v0.1.0
+python (Join-Path $skills 'yuanjie-writing-coach\scripts\validate_skill.py') --tag v0.1.1
 ```
 
 macOS / Linux：
@@ -88,29 +88,29 @@ macOS / Linux：
 ```bash
 SKILLS_DIR="${CODEX_HOME:-$HOME/.codex}/skills"
 mkdir -p "$SKILLS_DIR"
-git clone --branch v0.1.0 --depth 1 \
+git clone --branch v0.1.1 --depth 1 \
   https://github.com/yuanjie-skill-collect/yuanjie-writing-coach.git \
   "$SKILLS_DIR/yuanjie-writing-coach"
-python "$SKILLS_DIR/yuanjie-writing-coach/scripts/validate_skill.py" --tag v0.1.0
+python "$SKILLS_DIR/yuanjie-writing-coach/scripts/validate_skill.py" --tag v0.1.1
 ```
 
 ### Release ZIP
 
-1. 从 GitHub Releases 下载 `yuanjie-writing-coach-v0.1.0.zip` 和对应的 `.sha256` 文件。
+1. 从 GitHub Releases 下载 `yuanjie-writing-coach-v0.1.1.zip` 和对应的 `.sha256` 文件。
 2. 校验 SHA-256。
 3. 解压后，将顶层 `yuanjie-writing-coach/` 放入 `$CODEX_HOME/skills`；若未设置 `CODEX_HOME`，放入 `~/.codex/skills`。
-4. 运行 `python scripts/validate_skill.py --tag v0.1.0`。
+4. 运行 `python scripts/validate_skill.py --tag v0.1.1`。
 
 PowerShell 校验示例：
 
 ```powershell
-Get-FileHash .\yuanjie-writing-coach-v0.1.0.zip -Algorithm SHA256
+Get-FileHash .\yuanjie-writing-coach-v0.1.1.zip -Algorithm SHA256
 ```
 
 macOS / Linux 校验示例：
 
 ```bash
-sha256sum -c yuanjie-writing-coach-v0.1.0.zip.sha256
+sha256sum -c yuanjie-writing-coach-v0.1.1.zip.sha256
 ```
 
 ## 升级

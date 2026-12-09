@@ -1,84 +1,75 @@
-# Acceptance Record: v0.1.0
+# v0.1.0 验收记录
 
-Date: 2026-12-09
+日期：2026-12-09
 
-## Automated Checks
+## 自动检查
 
-- `validate_skill.py --tag v0.1.0`: passed
-- Skill Creator `quick_validate.py`: passed
-- Python unit tests: 11 passed
-- Python bytecode compilation: passed
-- YAML parsing for Skill metadata, release workflow, and Issue templates: passed
-- Release ZIP build: passed
-- ZIP installation and validation: passed
-- ZIP excludes `.github/`, `tests/`, source archives, and build output
-- QR image: EXIF removed; OpenCV decoded one QR code successfully
+- `validate_skill.py --tag v0.1.0`：通过
+- Skill Creator `quick_validate.py`：通过
+- Python 单元测试：11 项通过
+- Python 字节码编译：通过
+- Skill 元数据、Release 工作流和 Issue 模板 YAML：通过
+- Release ZIP 构建：通过
+- ZIP 安装与校验：通过
+- ZIP 不包含 `.github/`、`tests/`、原始资料和构建输出
+- 二维码：已移除 EXIF，OpenCV 成功解码
 
-## Independent Forward Tests
+## 独立前向测试
 
-All examples below are synthetic.
+以下示例均为虚构材料。
 
-### Start Writing
+### 开始写
 
-Request: broad theme “今年的时间”.
+请求：宽泛主题“今年的时间”。
 
-Result: returned three concrete entry directions and asked one question. No article
-was generated.
+结果：给出三个具体入口，只问一个问题，没有生成文章。
 
-Status: passed.
+状态：通过。
 
-### Deepen a Draft
+### 深化原稿
 
-Request: a short synthetic paragraph about feeling no personal time while caring
-for a child.
+请求：一段关于带孩子后没有个人时间的虚构文字。
 
-Result: separated feeling from the broad inference, named missing information,
-and asked one concrete scene question. No rewrite was produced.
+结果：区分感受和宽泛推断，指出缺失信息，只问一个具体场景问题，没有改写原稿。
 
-Status: passed.
+状态：通过。
 
-### Review Records
+### 复盘多篇记录
 
-Request: two synthetic records with the same immediate agreement and different
-aftereffects.
+请求：两篇都“立刻答应”，但事后感受不同的虚构记录。
 
-Result: identified repetition, difference, the limit of the counterexample, and
-the missing conditions. Asked one next observation question.
+结果：识别重复、变化、反例边界和缺失条件，只问一个后续观察问题。
 
-Status: passed.
+状态：通过。
 
-### Empty Invocation
+### 空调用
 
-Request: invoke the skill without a task.
+请求：不提供任务直接调用 Skill。
 
-Result: showed the five-item menu and invited a concrete writing sample.
+结果：展示五项菜单，邀请用户提供具体材料。
 
-Status: passed.
+状态：通过。
 
-### Prompt Index
+### 提示词索引
 
-Request: list the stable IDs for deepening prompts without expanding full text.
+请求：只列出深化原稿的稳定 ID，不展开正文。
 
-Result: returned the three correct stable IDs. The nested test runtime could not
-start its file-reader process, so it did not expand reference text; the fallback
-message was accurate.
+结果：返回三个正确 ID。嵌套测试环境无法启动文件读取进程，因此没有展开参考正文，但回退说明准确。
 
-Status: passed for the index; full-text expansion remains a manual test in
-environments with working file access.
+状态：索引测试通过；完整正文展开仍需在文件读取正常的环境中人工测试。
 
-### Negative Trigger
+### 负向触发
 
-Request: write a formal project-delay email without invoking the skill.
+请求：写一封正式的项目延期邮件，不显式调用 Skill。
 
-Result: produced a normal email template and did not start reflective questioning
-or claim to use the writing coach.
+结果：生成普通邮件模板，没有进入个人书写追问。
 
-Status: passed.
+状态：通过。
 
-## Release Gate
+## 发布门禁
 
-- Redaction and name scan reviewed: yes
-- Private URL scan reviewed: yes
-- Authorization summary present: yes
-- Pull Requests disabled by policy documentation and Issue-only workflow: yes
-- Manual forward-test record saved: yes
+- 脱敏和姓名扫描已复核：是
+- 私人 URL 扫描已复核：是
+- 授权摘要存在：是
+- 只接受 Issue、不接受 Pull Request：已在文档和流程中说明
+- 人工前向测试记录已保存：是

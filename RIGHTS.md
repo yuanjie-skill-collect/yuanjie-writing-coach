@@ -1,35 +1,24 @@
-# Rights and Authorization
+# 权利与授权
 
-This project is an independently maintained Codex Skill created by a participant
-of the "百日写作的奇迹·共修营".
+本项目是“百日写作的奇迹·共修营”学员独立制作和维护的 Codex Skill。
 
-The project owner states that Yuanjie authorized this participant to develop and
-publicly release the skill, use the project name `yuanjie-writing-coach`, and
-promote Yuanjie's official WeChat account in this repository.
+项目维护者说明：园姐已授权该学员开发并公开发布本 Skill，使用 `yuanjie-writing-coach` 名称，并在仓库中推广园姐的官方公众号。
 
-Authorization relationship:
+授权关系：
 
-- Authorized for development and public release.
-- Not produced personally by Yuanjie.
-- Does not represent official operation of the writing camp.
-- Public copies must retain the attribution and authorization notice in this
-  file and README.md.
+- 已获授权开发和公开发布。
+- 本项目并非园姐本人制作。
+- 本项目不代表写作营官方运营。
+- 公开副本必须保留本文件和 README 中的署名与授权说明。
 
-The detailed private authorization record, including any separate scope, term,
-or withdrawal conditions, is retained by the project maintainer outside this
-public repository. This file is a public summary, not the underlying agreement.
+包含具体范围、期限或撤回条件的完整授权记录由项目维护者保存在公开仓库之外。本文件是公开摘要，不是授权协议本身。
 
-## No Raw Camp Archive
+## 不包含训练营原始档案
 
-This repository does not redistribute full WeChat articles, full Feishu documents,
-source PDFs, private links, questionnaires, meeting recordings, access passwords,
-or participant records.
+本仓库不转发完整的公众号文章、飞书文档、原始 PDF、私人链接、问卷、会议录像、访问密码或学员记录。
 
-Only adapted methods, de-identified examples, short prompt entries, and a coarse
-public source map are included.
+公开内容只包含改编方法、脱敏示例、少量提示词条目和粗粒度来源索引。
 
-## Takedown and Correction
+## 更正与撤回
 
-If an attribution, link, quote, or authorization detail needs correction, open a
-repository issue without including private source material. The maintainer will
-replace or remove the affected content before the next release.
+如果署名、链接、引文或授权说明需要更正，请提交不包含私人资料的 Issue。维护者会在下一次发布前替换或移除相关内容。

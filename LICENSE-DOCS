@@ -1,21 +1,23 @@
-Documentation License
-=====================
+文档许可证说明
+================
 
-Unless a file states otherwise, the non-code documentation in this repository -
-including README.md, RIGHTS.md, THIRD-PARTY-NOTICES.md, CHANGELOG.md, and the
-Markdown files under references/, docs/, and assets/ - is licensed under the
-Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
-License (CC BY-NC-SA 4.0).
+除文件另有说明外，本仓库中的非代码文档，包括 README.md、RIGHTS.md、
+THIRD-PARTY-NOTICES.md、CHANGELOG.md，以及 references/、docs/ 和 assets/
+目录中的 Markdown 文档，采用 Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）
+许可证。
 
-License summary:
+许可证摘要：
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-Legal code:
+正式法律文本：
 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
-Attribution should identify "yuanjie-writing-coach" and the maintainers named in
-RIGHTS.md. Commercial redistribution of the licensed documentation is not
-permitted without separate permission from the relevant rights holder.
+以上中文内容仅为项目使用说明。许可证的正式法律文本以 Creative Commons
+发布的英文版本为准。
 
-Executable code and scripts are licensed separately under the MIT License in
-LICENSE. Third-party materials are identified in THIRD-PARTY-NOTICES.md.
+署名时应注明项目名称 “yuanjie-writing-coach” 和 RIGHTS.md 中列出的维护者。
+未经相关权利人另行许可，不得将本许可证覆盖的文档用于商业再分发。
+
+可执行代码和脚本采用单独的 MIT License，见 LICENSE。第三方材料见
+THIRD-PARTY-NOTICES.md。

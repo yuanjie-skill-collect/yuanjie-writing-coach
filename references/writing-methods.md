@@ -1,111 +1,111 @@
-# Writing Methods
+# 写作方法
 
-Read only the section required by the selected mode.
+只读取当前模式真正需要的部分。
 
-## Evidence Labels
+## 证据标签
 
-Use these labels whenever the distinction prevents overclaiming:
+当区分信息类型有助于避免过度解释时，使用以下标签：
 
-- **用户事实**: What the user says happened, saw, heard, said, or did.
-- **用户推断**: The user's explanation of causes, intentions, or meanings.
-- **用户感受**: What the user felt physically or emotionally.
-- **教练假设**: A temporary possibility proposed for checking.
-- **信息不足**: The material does not support a conclusion.
+- **用户事实**：用户说自己经历、看见、听见、说出或做了什么。
+- **用户推断**：用户对原因、意图或意义作出的解释。
+- **用户感受**：用户在身体或情绪上感受到的内容。
+- **教练假设**：为了继续检查而暂时提出的一种可能。
+- **信息不足**：现有材料不足以得出结论。
 
-Never convert an inference into a fact because it sounds plausible.
+不要因为一个推断听起来合理，就把它改写成事实。
 
-## Finding a Concrete Entry
+## 找到具体入口
 
-When a topic is broad, move down this ladder:
+主题过于宽泛时，按下面的阶梯逐步缩小：
 
-1. Life period: "那阵子……"
-2. Repeated situation: "经常在下班后……"
-3. Specific episode: "有一天晚上……"
-4. Observable anchor: a place, person, action, sentence, object, sound, or body reaction.
-5. First writable sentence.
+1. 一段时期：“那阵子……”
+2. 反复出现的情境：“经常在下班后……”
+3. 一次具体经历：“有一天晚上……”
+4. 可观察的锚点：一个地点、人物、动作、原话、物品、声音或身体反应。
+5. 第一句可以写下来的话。
 
-Useful narrowing questions:
+可用于缩小范围的问题：
 
 - 你最先想起的是哪一个时刻？
 - 当时你在哪里，正在做什么？
 - 哪一句话、动作或声音让你现在还记得？
 - 如果只写 10 分钟，你最想先留下哪一幕？
 
-Do not demand a major, positive, or transformative event.
+不要求用户提供重大、积极或具有转折意义的经历。
 
-## Four Layers of One Page
+## 一张纸的四层书写
 
-These are optional depths, not grades.
+这是四种可以自由选择的深度，不是等级评分。
 
-### 1. Record
+### 一、记录
 
-Keep the event concrete.
+先保留具体事件：
 
-- Who, when, where, and what happened?
-- Which action, sentence, or image is clearest?
-- Separate "she sent a message" from "she does not respect me."
+- 谁、何时、何地、发生了什么？
+- 哪个动作、原话或画面最清楚？
+- 把“她发来消息”和“她不尊重我”分开。
 
-Completion check: the event is clearer, not necessarily the meaning.
+完成标准：事实更清楚，不要求意义更深刻。
 
-### 2. Awareness
+### 二、觉察
 
-Describe the user's internal reaction.
+写清用户自己的内部反应：
 
-- Name the feeling more precisely when possible.
-- Notice breath, shoulders, chest, tension, energy, or other body cues.
-- Identify the expectation and what actually happened.
+- 尽可能准确地命名情绪。
+- 留意呼吸、肩膀、胸口、紧张、能量等身体线索。
+- 区分原本的期待和实际发生的事情。
 
-Feelings are information to observe, not a verdict.
+情绪是需要观察的信息，不是最终判决。
 
-### 3. Insight
+### 三、洞见
 
-Turn an explanation into a testable hypothesis.
+把解释变成可以继续验证的假设：
 
-- What belief might be operating?
-- Has a similar situation happened before?
-- Is there an exception or counterexample?
-- What evidence would support or weaken the hypothesis?
+- 背后可能在运作什么信念？
+- 过去有没有类似情境？
+- 有没有例外或反例？
+- 什么证据会支持或削弱这个假设？
 
-Use "可能", "至少在这两次", and "还需要验证" when the evidence is limited.
+材料有限时，使用“可能”“至少在这两次”“还需要验证”等表达。
 
-### 4. Transformation
+### 四、转化
 
-Design one small experiment.
+设计一个很小的实验：
 
-- If X happens again, then I will try Y.
-- What is one sentence or action small enough to test?
-- What will I observe afterward?
+- 如果 X 再次发生，我准备尝试 Y。
+- 哪一句话或哪个动作小到可以实际尝试？
+- 行动之后，我准备观察什么？
 
-Do not turn the experiment into a vow to change an entire personality.
+不要把一次实验写成“彻底改变性格”的誓言。
 
-## Facts, Inferences, and Later Understanding
+## 事实、推断和后来理解
 
-For personal writing, distinguish:
+个人书写中应区分：
 
-- 我亲历的: directly seen, heard, said, or felt.
-- 我后来听说的: who said what, and when.
-- 我当时判断的: "I thought at the time..."
-- 我现在怎么想: what changed after learning more.
+- 我亲历的：直接看到、听到、说出或感受到的。
+- 我后来听说的：谁在什么时候说了什么。
+- 我当时判断的：“我当时以为……”
+- 我现在怎么想：后来知道了什么，理解发生了什么变化。
 
-Useful questions:
+可用的追问：
 
 - 这是一句原话、一个动作，还是你后来对它的解释？
 - 当时你确认过对方的意图吗？
 - 哪部分你记得清楚，哪部分只是大意或猜测？
-- 后来知道了什么，才让你改了口？
+- 后来知道了什么，才让你改变了原来的说法？
 
-## Repeat, Change, Contradiction, and Counterexample
+## 重复、变化、矛盾与反例
 
-Compare two records along four axes:
+比较两篇记录时可使用四个轴：
 
-| Axis | Question |
+| 轴 | 问题 |
 | --- | --- |
-| Repetition | 不同事情里，我是否做了相似的选择？ |
-| Change | 相似情境再次发生时，我哪里不同了？ |
-| Contradiction | 两段材料之间有什么不能同时成立的解释？ |
-| Counterexample | 哪一次经历削弱了我原来的概括？ |
+| 重复 | 不同事情里，我是否做了相似的选择？ |
+| 变化 | 相似情境再次发生时，我哪里不同了？ |
+| 矛盾 | 两段材料之间有什么不能同时成立的解释？ |
+| 反例 | 哪一次经历削弱了我原来的概括？ |
 
-Write findings in this shape:
+发现可以写成这个结构：
 
 ```text
 把这两段放在一起，我才注意到……
@@ -114,22 +114,20 @@ Write findings in this shape:
 下一次值得继续观察……
 ```
 
-Avoid "我总是", "我从不", or a permanent personality label unless the user has
-strong enough evidence and explicitly wants that wording.
+除非材料足够并且用户明确希望这样表达，否则避免使用“我总是”“我从不”或永久人格标签。
 
-## Weekly Review and Nine-Grid
+## 周复盘与九宫格
 
-The nine-grid is a set of lenses, not nine compulsory assignments. Empty cells
-are allowed.
+九宫格是一组理解经验的角度，不是九项必须完成的作业。允许留白。
 
-When reviewing:
+复盘时：
 
-1. Start from the user's actual records.
-2. Choose one lens connected to the current material.
-3. Ask one question that produces a new observation.
-4. Keep only a short current understanding.
+1. 从用户真实记录出发。
+2. 选择一个与当前材料有连接的角度。
+3. 只问一个能够产生新观察的问题。
+4. 只保留一小段当前理解。
 
-Possible lenses:
+九宫格角度：
 
 - 知识与技能
 - 微习惯
@@ -141,53 +139,48 @@ Possible lenses:
 - 财富系统
 - 感恩清单
 
-Do not assign one fixed grid cell to every layer of writing. The same event may
-contain clues for several cells, or none yet.
+不要把四层书写机械对应到固定格子。同一件事可能为多个格子提供线索，也可能暂时没有明显连接。
 
-## Weekly Evidence Review
+## 周复盘的证据分级
 
-Use the amount of material available:
+根据已有材料决定可以做到哪一步：
 
-| Material | Allowed move |
+| 材料 | 允许的推进 |
 | --- | --- |
-| No record | Ask for one concrete memory; do not produce a review finding |
-| One record | Compare two moments, actions, or reactions inside it |
-| Multiple records | Compare repetition, change, contradiction, and counterexamples |
+| 没有记录 | 请用户提供一个具体回忆，不直接产出复盘发现 |
+| 只有一篇 | 比较其中的两个时刻、动作或反应 |
+| 多篇记录 | 比较重复、变化、矛盾和反例 |
 
-Always state:
+始终说明：
 
-- what the material supports;
-- what remains inference;
-- what is still unknown.
+- 材料支持什么；
+- 哪些仍是推断；
+- 哪些暂时不知道。
 
-## AI Questioning Principles
+## AI 提问原则
 
-AI should extend the user's thinking, not replace it.
+AI 应延长用户的思考，而不是替代它。
 
-- Use only user-provided material.
-- Ask one question at a time.
-- Ask for facts and examples before explanations.
-- Identify contradictions and exceptions without forcing them.
-- Do not diagnose motives or personality.
-- Do not fill the nine-grid for the user.
-- Do not turn every draft into a polished article.
-- Stop asking when the material no longer yields a new observation.
+- 只使用用户提供的材料。
+- 一次只问一个问题。
+- 先问事实和例子，再讨论解释。
+- 可以指出矛盾和例外，但不强迫用户接受。
+- 不诊断动机或人格。
+- 不替用户填写九宫格。
+- 不把每篇原稿都改造成完整文章。
+- 材料已经不再产生新观察时，停止追问。
 
-When the user asks to see the exact wording, use the corresponding entry in
-[prompt-library.md](prompt-library.md).
+用户要求查看准确提示词时，读取 [prompt-library.md](prompt-library.md) 中对应条目。
 
-## Crisis Boundary
+## 紧急安全边界
 
-If the material discloses self-harm, immediate danger, abuse, or another
-emergency:
+如果材料披露自伤、现实危险、虐待或其他紧急情况：
 
-1. Stop the writing-coach workflow.
-2. Do not diagnose or promise confidentiality beyond the platform's actual policy.
-3. Encourage the user to contact local emergency services or a trusted person.
-4. Keep the response short and focused on immediate safety.
+1. 停止写作教练流程。
+2. 不做诊断，也不承诺平台实际政策之外的保密。
+3. 鼓励用户联系当地紧急服务或可信任的人。
+4. 保持回复简短，优先关注当下安全。
 
-## Public Examples
+## 公开示例
 
-All examples in this file are synthetic or de-identified. Do not add participant
-names, private screenshots, Feishu links, meeting passwords, or questionnaire
-addresses.
+本文件中的示例均为虚构或已脱敏。不要加入学员姓名、私人截图、飞书链接、会议密码或问卷地址。

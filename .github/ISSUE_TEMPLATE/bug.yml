@@ -1,53 +1,53 @@
-name: Bug report
-description: Report an installation, routing, or behavior problem using a de-identified example.
-title: "[Bug] "
+name: 问题反馈
+description: 使用脱敏示例报告安装、分流或行为问题。
+title: "[问题] "
 labels:
   - bug
 body:
   - type: markdown
     attributes:
       value: |
-        Do not paste private drafts, real names, Feishu links, meeting passwords, credentials, or screenshots with personal information. Use a synthetic example.
+        不要粘贴私人原稿、真实姓名、飞书链接、会议密码、凭据或包含个人信息的截图。请使用虚构示例。
   - type: input
     id: version
     attributes:
-      label: Installed version
-      placeholder: "v0.1.0"
+      label: 已安装版本
+      placeholder: "v0.1.1"
     validations:
       required: true
   - type: dropdown
     id: install_method
     attributes:
-      label: Installation method
+      label: 安装方式
       options:
-        - Git clone
+        - Git 克隆
         - Release ZIP
-        - Other
+        - 其他
     validations:
       required: true
   - type: textarea
     id: request
     attributes:
-      label: De-identified request
-      description: Replace all personal details with roles or synthetic text.
+      label: 脱敏后的请求
+      description: 将所有个人细节替换为角色或虚构文本。
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Expected behavior
+      label: 预期行为
     validations:
       required: true
   - type: textarea
     id: actual
     attributes:
-      label: Actual behavior
+      label: 实际行为
     validations:
       required: true
   - type: checkboxes
     id: privacy
     attributes:
-      label: Privacy confirmation
+      label: 隐私确认
       options:
-        - label: I removed names, private drafts, private links, credentials, and identifying details.
+        - label: 我已移除姓名、私人原稿、私人链接、凭据和可识别个人身份的信息。
           required: true
