@@ -30,10 +30,10 @@ class ValidationTests(unittest.TestCase):
         return target
 
     def test_complete_repository_passes(self) -> None:
-        self.assertEqual([], VALIDATOR.validate(ROOT, "v0.1.1"))
+        self.assertEqual([], VALIDATOR.validate(ROOT, "v0.2.0"))
 
     def test_allowlisted_brand_name_passes(self) -> None:
-        errors = VALIDATOR.validate(ROOT, "v0.1.1")
+        errors = VALIDATOR.validate(ROOT, "v0.2.0")
         self.assertFalse(any("园姐" in error for error in errors))
 
     def test_wrong_tag_fails(self) -> None:
@@ -65,7 +65,7 @@ class ValidationTests(unittest.TestCase):
 
     def test_version_changelog_mismatch_fails(self) -> None:
         target = self.make_copy()
-        (target / "VERSION").write_text("0.2.0\n", encoding="utf-8")
+        (target / "VERSION").write_text("9.9.9\n", encoding="utf-8")
         errors = VALIDATOR.validate(target)
         self.assertTrue(any("CHANGELOG.md 中没有" in error for error in errors))
 
@@ -77,6 +77,33 @@ class ValidationTests(unittest.TestCase):
         )
         errors = VALIDATOR.validate(target)
         self.assertTrue(any("中文内容过少" in error for error in errors))
+
+    def test_modified_source_prompt_fails(self) -> None:
+        target = self.make_copy()
+        path = target / "references" / "prompt-library.md"
+        text = path.read_text(encoding="utf-8")
+        text = text.replace("找到入口后，停止代答，让我自己写。", "找到入口后，替我直接写。")
+        path.write_text(text, encoding="utf-8")
+        errors = VALIDATOR.validate(target)
+        self.assertTrue(any("原文存档不是逐字原文" in error for error in errors))
+
+    def test_source_without_wrapped_boundary_fails(self) -> None:
+        target = self.make_copy()
+        path = target / "references" / "prompt-library.md"
+        text = path.read_text(encoding="utf-8")
+        text = text.replace("【使用边界｜最高优先级】", "【缺少边界】", 1)
+        path.write_text(text, encoding="utf-8")
+        errors = VALIDATOR.validate(target)
+        self.assertTrue(any("可执行块必须以完整固定边界包开头" in error for error in errors))
+
+    def test_missing_exploration_prompt_fails(self) -> None:
+        target = self.make_copy()
+        path = target / "references" / "prompt-library.md"
+        text = path.read_text(encoding="utf-8")
+        text = text.replace("### explore-angles-01", "### removed-explore-prompt")
+        path.write_text(text, encoding="utf-8")
+        errors = VALIDATOR.validate(target)
+        self.assertTrue(any("提示词库缺少稳定 ID" in error for error in errors))
 
 
 if __name__ == "__main__":
